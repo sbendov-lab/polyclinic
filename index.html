@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Поликлиника - Главная</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>🏥 Городская Поликлиника</h1>
+        <nav>
+            <a href="#services">Услуги</a>
+            <a href="#doctors">Врачи</a>
+            <a href="#appointment">Запись</a>
+        </nav>
+    </header>
+
+    <section id="services">
+        <h2>Наши услуги</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <h3> Терапия</h3>
+                <p>Общий осмотр и консультации</p>
+            </div>
+            <div class="service-card">
+                <h3>🦷 Стоматология</h3>
+                <p>Лечение зубов</p>
+            </div>
+            <div class="service-card">
+                <h3>👁️ Офтальмология</h3>
+                <p>Проверка зрения</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="doctors">
+        <h2>Наши врачи</h2>
+        <table class="doctors-table">
+            <tr>
+                <th>ФИО</th>
+                <th>Специальность</th>
+                <th>Стаж</th>
+            </tr>
+            <tr>
+                <td>Иванов Иван Иванович</td>
+                <td>Терапевт</td>
+                <td>15 лет</td>
+            </tr>
+            <tr>
+                <td>Петрова Мария Петровна</td>
+                <td>Стоматолог</td>
+                <td>10 лет</td>
+            </tr>
+            <tr>
+                <td>Сидоров Алексей Владимирович</td>
+                <td>Офтальмолог</td>
+                <td>12 лет</td>
+            </tr>
+        </table>
+    </section>
+
+    <section id="appointment">
+        <h2>Запись на приём</h2>
+        <form class="appointment-form">
+            <input type="text" placeholder="Ваше имя" required>
+            <input type="tel" placeholder="Телефон" required>
+            <select>
+                <option>Выберите врача</option>
+                <option>Терапевт</option>
+                <option>Стоматолог</option>
+                <option>Офтальмолог</option>
+            </select>
+            <button type="submit">Записаться</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Городская Поликлиника</p>
+    </footer>
+</body>
+</html>
